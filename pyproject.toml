@@ -27,7 +27,7 @@ dependencies = [
     # rich is used for the CLI console display
     "rich>=13.6.0",
     # Typer is used for the CLI arg parsing. Install 'rich-cli' extra for enhanced features.
-    "typer-slim>=0.12.4",
+    "typer>=0.12.4",
     # tomlkit is used to save programmatically defined environment stacks,
     # as well as for writing tool configuration files when locking and building layers
     "tomlkit>=0.13.2",
